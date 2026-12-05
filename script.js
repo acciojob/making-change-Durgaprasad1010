@@ -1,13 +1,14 @@
 const makeChange = (c) => {
   // your name here
-  const q = Math.floor(c / 25);
-  c %= 25;
+	const amount = parseInt(c)
+  const q = Math.floor(amount / 25);
+  amount %= 25;
 
-  const d = Math.floor(c / 10);
-  c %= 10;
+  const d = Math.floor(amount / 10);
+  amount %= 10;
 
-  const n = Math.floor(c / 5);
-  const p = c % 5;
+  const n = Math.floor(amount / 5);
+  const p = amount % 5;
 
   return { q, d, n, p };
 }
